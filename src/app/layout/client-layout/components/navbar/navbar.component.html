@@ -1,0 +1,90 @@
+<!-- Responsive Navbar -->
+<nav class="bg-gradient-to-r from-[#ffff] to-[#F89F1F] to-[#382A1E] shadow">
+  <div class="container mx-auto px-4">
+    <div class="flex items-center justify-between py-4">
+      <!-- Logo -->
+    <div>
+      <img src="/images/teako.png" alt="icon" class="w-32  object-contain text-purple-600" />
+    </div>
+
+      <!-- Desktop Menu -->
+      <div class="hidden sm:flex sm:items-center space-x-4">
+        <button routerLink="/" class=" font-semibold px-4 py-2 rounded-md hover:bg-purple-600 hover:text-white transition duration-300">
+          Home
+        </button>
+
+        <button routerLink="/about-us" class=" font-semibold px-4 py-2 rounded-md hover:bg-purple-600 hover:text-white transition duration-300">
+          About Us
+        </button>
+
+        <button (click)="goToContactSection()" class=" font-semibold px-4 py-2 rounded-md hover:bg-purple-600 hover:text-white transition duration-300">
+          Contact Us
+        </button>
+      </div>
+
+      <!-- Desktop Auth Links -->
+      <!-- <div class="hidden sm:flex sm:items-center space-x-4">
+        <a href="#" class="text-gray-800 text-sm font-semibold hover:text-purple-600">Sign in</a>
+        <a href="#" class="text-gray-800 text-sm font-semibold border px-4 py-2 rounded-lg hover:text-purple-600 hover:border-purple-600">Sign up</a>
+      </div> -->
+
+      <!-- Mobile Menu Button -->
+      <div class="sm:hidden cursor-pointer">
+      <span class="material-symbols-outlined" *ngIf="!isMenuOpen" (click)="toggleMenuOpen()">menu</span>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+<div
+  class="fixed inset-0 w-[70%] z-50 sm:hidden backdrop-blur-md bg-white/70 py-6 px-4 overflow-y-auto"
+  *ngIf="isMenuOpen"
+>
+  <div class="flex flex-col  h-full">
+
+        <div class="flex justify-end mb-6">
+      <button
+        (click)="isMenuOpen = false"
+        class="text-gray-700 hover:text-purple-600 transition text-3xl font-light"
+      >
+        &times;
+      </button>
+    </div>
+
+
+    <!-- Navigation Links -->
+    <div class="flex flex-col flex-grow space-y-4">
+      <button routerLink="/"
+        class="w-full text-left text-gray-800 text-lg font-semibold border border-gray-400 px-4 py-2 rounded-lg hover:bg-purple-600 hover:text-white transition duration-300"
+      >
+        Home
+      </button>
+
+      <button routerLink="/about-us"
+        class="w-full text-left text-gray-800 text-lg font-semibold border border-gray-400 px-4 py-2 rounded-lg hover:bg-purple-600 hover:text-white transition duration-300"
+      >
+        About Us
+      </button>
+
+      <button (click)="goToContactSection()"
+        class="w-full text-left text-gray-800 text-lg font-semibold border border-gray-400 px-4 py-2 rounded-lg hover:bg-purple-600 hover:text-white transition duration-300"
+      >
+        Contact Us
+      </button>
+    </div>
+
+
+    <!-- Bottom Section -->
+    <!-- <div class="border-t pt-4 mt-auto flex justify-between items-center">
+      <a href="#" class="text-gray-800 text-sm font-semibold hover:text-purple-600">Sign in</a>
+      <a
+        href="#"
+        class="text-gray-800 text-sm font-semibold border px-4 py-2 rounded-lg hover:text-purple-600 hover:border-purple-600"
+      >
+        Sign up
+      </a>
+    </div> -->
+  </div>
+</div>
+
+  </div>
+</nav>

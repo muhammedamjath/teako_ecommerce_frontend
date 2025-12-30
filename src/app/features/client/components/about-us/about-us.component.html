@@ -1,0 +1,191 @@
+<!-- Hero Section -->
+<section class="relative bg-gradient-to-r from-amber-900 to-amber-700 py-20 text-white overflow-hidden">
+  <!-- Background Pattern -->
+  <div class="absolute inset-0 opacity-10">
+    <div class="absolute top-0 left-0 w-72 h-72 bg-amber-400 rounded-full -translate-x-1/2 -translate-y-1/2"></div>
+    <div class="absolute bottom-0 right-0 w-96 h-96 bg-amber-500 rounded-full translate-x-1/3 translate-y-1/3"></div>
+  </div>
+  
+  <div class="container mx-auto px-4 relative z-10">
+    <div class="max-w-3xl mx-auto text-center">
+      <h1 class="text-5xl md:text-6xl font-bold mb-6">About Teako Interiors</h1>
+      <p class="text-xl md:text-2xl text-amber-100 mb-8 leading-relaxed">
+        Transforming Spaces with Premium Doors, Windows, and Complete Interior Solutions
+      </p>
+      <div class="w-24 h-1 bg-amber-400 mx-auto mb-8"></div>
+    </div>
+  </div>
+</section>
+
+<!-- Our Story Section -->
+<section class="py-16 bg-white">
+  <div class="container mx-auto px-4">
+    <div class="flex flex-col lg:flex-row items-center gap-12">
+      <div class="lg:w-1/2">
+        <div class="relative">
+          <img 
+            src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" 
+            alt="Teako Interiors Showroom" 
+            class="rounded-2xl shadow-2xl"
+          >
+          <div class="absolute -bottom-6 -right-6 bg-amber-600 text-white p-6 rounded-2xl shadow-xl">
+            <div class="text-3xl font-bold">9+</div>
+            <div class="text-sm">Years Experience</div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="lg:w-1/2">
+        <h2 class="text-4xl font-bold text-gray-800 mb-6">Our Story</h2>
+        <div class="space-y-4 text-gray-600 text-lg leading-relaxed">
+          <p>
+            Founded with a passion for creating beautiful, functional living spaces, Teako Interiors has been at the 
+            forefront of home transformation for over 15 years. What started as a specialized door and window provider 
+            has evolved into a comprehensive interior solutions company.
+          </p>
+          <p>
+            We understand that your home is your sanctuary. That's why we're committed to delivering exceptional 
+            quality in every product and service we offer. From the front door that welcomes you home to the curtains 
+            that frame your view, every detail matters.
+          </p>
+          <p>
+            Our team of designers, craftsmen, and installation experts work together to bring your vision to life, 
+            ensuring that every project reflects your unique style while maintaining the highest standards of 
+            quality and functionality.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Stats Section -->
+<section class="py-16 bg-amber-50">
+  <div class="container mx-auto px-4">
+    <div class="text-center mb-12">
+      <h2 class="text-4xl font-bold text-gray-800 mb-4">Why Choose Teako Interiors</h2>
+      <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+        Our commitment to excellence is reflected in every project we undertake
+      </p>
+    </div>
+    
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+      <div *ngFor="let stat of stats" class="text-center">
+        <div class="text-4xl md:text-5xl font-bold text-amber-600 mb-2">{{ stat.number }}</div>
+        <div class="text-gray-700 font-medium">{{ stat.label }}</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Services Overview -->
+<section class="py-16 bg-white">
+  <div class="container mx-auto px-4">
+    <div class="text-center mb-12">
+      <h2 class="text-4xl font-bold text-gray-800 mb-4">What We Offer</h2>
+      <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+        Comprehensive solutions for every aspect of your home's interior
+      </p>
+    </div>
+    
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+      <div *ngFor="let service of services" class="bg-gray-50 rounded-2xl p-8 hover:shadow-lg transition-shadow duration-300">
+        <div class="text-4xl mb-4">{{ service.icon }}</div>
+        <h3 class="text-2xl font-bold text-gray-800 mb-4">{{ service.title }}</h3>
+        <p class="text-gray-600 mb-6 leading-relaxed">{{ service.description }}</p>
+        <ul class="space-y-2">
+          <li *ngFor="let item of service.items" class="flex items-center text-gray-700">
+            <svg class="w-5 h-5 text-amber-500 mr-3" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+            </svg>
+            {{ item }}
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Our Values -->
+<section class="py-16 bg-amber-900 text-white">
+  <div class="container mx-auto px-4">
+    <div class="text-center mb-12">
+      <h2 class="text-4xl font-bold mb-4">Our Values</h2>
+      <p class="text-xl text-amber-100 max-w-3xl mx-auto">
+        The principles that guide everything we do at Teako Interiors
+      </p>
+    </div>
+    
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+      <div *ngFor="let value of values" class="text-center">
+        <div class="text-5xl mb-4">{{ value.icon }}</div>
+        <h3 class="text-xl font-bold mb-4">{{ value.title }}</h3>
+        <p class="text-amber-100 leading-relaxed">{{ value.description }}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Process Section -->
+<section class="py-16 bg-white">
+  <div class="container mx-auto px-4">
+    <div class="text-center mb-12">
+      <h2 class="text-4xl font-bold text-gray-800 mb-4">Our Process</h2>
+      <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+        How we bring your vision to life, step by step
+      </p>
+    </div>
+    
+    <div class="max-w-4xl mx-auto">
+      <div class="flex flex-col md:flex-row justify-between items-center mb-12">
+        <div class="text-center mb-8 md:mb-0">
+          <div class="w-16 h-16 bg-amber-600 text-white rounded-full flex items-center justify-center text-xl font-bold mx-auto mb-4">1</div>
+          <h3 class="text-lg font-bold text-gray-800 mb-2">Consultation</h3>
+          <p class="text-gray-600">Understanding your needs and vision</p>
+        </div>
+        
+        <div class="hidden md:block w-24 h-1 bg-amber-200"></div>
+        
+        <div class="text-center mb-8 md:mb-0">
+          <div class="w-16 h-16 bg-amber-600 text-white rounded-full flex items-center justify-center text-xl font-bold mx-auto mb-4">2</div>
+          <h3 class="text-lg font-bold text-gray-800 mb-2">Design</h3>
+          <p class="text-gray-600">Creating customized solutions</p>
+        </div>
+        
+        <div class="hidden md:block w-24 h-1 bg-amber-200"></div>
+        
+        <div class="text-center mb-8 md:mb-0">
+          <div class="w-16 h-16 bg-amber-600 text-white rounded-full flex items-center justify-center text-xl font-bold mx-auto mb-4">3</div>
+          <h3 class="text-lg font-bold text-gray-800 mb-2">Production</h3>
+          <p class="text-gray-600">Crafting with precision and care</p>
+        </div>
+        
+        <div class="hidden md:block w-24 h-1 bg-amber-200"></div>
+        
+        <div class="text-center">
+          <div class="w-16 h-16 bg-amber-600 text-white rounded-full flex items-center justify-center text-xl font-bold mx-auto mb-4">4</div>
+          <h3 class="text-lg font-bold text-gray-800 mb-2">Installation</h3>
+          <p class="text-gray-600">Perfect execution and finishing</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA Section -->
+<section class="py-16 bg-gradient-to-r from-amber-600 to-amber-700 text-white">
+  <div class="container mx-auto px-4 text-center">
+    <h2 class="text-4xl font-bold mb-6">Ready to Transform Your Space?</h2>
+    <p class="text-xl text-amber-100 mb-8 max-w-2xl mx-auto">
+      Let's work together to create the home of your dreams with our comprehensive door, window, and interior solutions.
+    </p>
+    <div class="flex flex-col sm:flex-row gap-4 justify-center">
+      <button class="bg-white text-amber-700 px-8 py-4 rounded-lg font-bold hover:bg-amber-50 transition duration-300">
+        Book a Free Consultation
+      </button>
+      <!-- <button class="border-2 border-white text-white px-8 py-4 rounded-lg font-bold hover:bg-white hover:text-amber-700 transition duration-300">
+        View Our Portfolio
+      </button> -->
+    </div>
+  </div>
+</section>
