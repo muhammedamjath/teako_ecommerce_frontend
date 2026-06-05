@@ -10,6 +10,13 @@ export const clientRoutes: Routes = [
     children: [
       { path: '', component: HomeComponent },
       { path: 'about-us', component: AboutUsComponent },
+      {
+        path: 'product',
+        loadChildren: () =>
+          import('./components/products/products.routes').then(
+            (m) => m.productsRoutes
+          ),
+      },
     ],
   },
 ];
